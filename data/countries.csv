@@ -1,0 +1,248 @@
+country_code,country_name,capital_name,latitude,longitude
+004,Afghanistan,Kabul,34.53,69.17
+248,Aland Islands,Hammarland,60.22,19.75
+008,Albania,Tirana,41.33,19.82
+012,Algeria,Algiers,36.75,3.04
+016,American Samoa,Pago Pago,-14.28,-170.70
+020,Andorra,Andorra la Vella,42.51,1.52
+024,Angola,Luanda,-8.84,13.23
+660,Anguilla,The Valley,18.22,-63.06
+010,Antarctica,Research stations in Antarctica,-82.86,135
+028,Antigua and Barbuda,St. John's,17.12,-61.85
+032,Argentina,Buenos Aires,-34.61,-58.38
+051,Armenia,Yerevan,40.18,44.51
+533,Aruba,Oranjestad,12.52,-70.03
+036,Australia,Canberra,-35.28,149.13
+040,Austria,Vienna,48.21,16.37
+031,Azerbaijan,Baku,40.38,49.89
+044,Bahamas,Nassau,25.06,-77.34
+048,Bahrain,Manama,26.22,50.58
+050,Bangladesh,Dhaka,23.71,90.41
+052,Barbados,Bridgetown,13.10,-59.62
+112,Belarus,Minsk,53.90,27.57
+056,Belgium,Brussels,50.85,4.35
+084,Belize,Belmopan,17.25,-88.77
+204,Benin,Porto-Novo,6.50,2.60
+060,Bermuda,Hamilton,32.29,-64.78
+064,Bhutan,Thimphu,27.47,89.64
+068,Bolivia,Sucre,-19.03,-65.26
+070,Bosnia and Herzegovina,Sarajevo,43.85,18.36
+072,Botswana,Gaborone,-24.65,25.91
+074,Bouvet Island,Bouvet Island,-54.43,3.40
+076,Brazil,Brasília,-15.78,-47.93
+086,British Indian Ocean Territory,Diego Garcia,72.46,7.24
+092,British Virgin Islands,Road Town,18.42,-64.62
+096,Brunei,Bandar Seri Begawan,4.94,114.95
+100,Bulgaria,Sofia,42.70,23.32
+854,Burkina Faso,Ouagadougou,12.37,-1.53
+108,Burundi,Bujumbura,-3.38,29.36
+116,Cambodia,Phnom Penh,11.56,104.92
+120,Cameroon,Yaoundé,3.87,11.52
+124,Canada,Ottawa,45.41,-75.70
+132,Cape Verde,Praia,14.93,-23.51
+136,Cayman Islands,George Town,19.29,-81.37
+140,Central African Republic,Bangui,4.36,18.55
+148,Chad,N'Djamena,12.11,15.04
+152,Chile,Santiago,-33.46,-70.65
+156,China,Beijing,39.91,116.40
+344,Hong Kong,Hong Kong,22.29,114.16
+446,Macao,Macao,22.2,113.55
+162,Christmas Island,The Settlement,-10.42,105.68
+166,Cocos Islands,West Island,-12.16,96.82
+170,Colombia,Bogotá,4.61,-74.08
+174,Comoros,Moroni,-11.70,43.26
+178,Congo,Brazzaville,-4.27,15.28
+180,Congo,Kinshasa,-4.32,15.31
+184,Cook Islands,Avarua,-21.21,-159.78
+188,Costa Rica,San José,9.93,-84.08
+384,Cote d'Ivoire,Abidjan,5.35,-4.02
+191,Croatia,Zagreb,45.81,15.98
+192,Cuba,Havana,23.13,-82.38
+196,Cyprus,Nicosia,35.17,33.37
+203,Czech Republic,Prague,50.09,14.42
+208,Denmark,Copenhagen,55.68,12.57
+262,Djibouti,Djibouti,11.59,43.15
+212,Dominica,Roseau,15.3,-61.39
+214,Dominican Republic,Santo Domingo,18.5,-69.99
+218,Ecuador,Quito,-0.23,-78.52
+818,Egypt,Cairo,30.06,31.25
+222,El Salvador,San Salvador,13.69,-89.19
+226,Equatorial Guinea,Malabo,3.75,8.78
+232,Eritrea,Asmara,15.33,38.93
+233,Estonia,Tallinn,59.44,24.75
+231,Ethiopia,Addis Ababa,9.02,38.75
+238,Falkland Islands (Malvinas),Stanley,-51.7,-57.85
+234,Faroe Islands,Tórshavn,62.01,-6.77
+242,Fiji,Suva,-18.14,178.44
+246,Finland,Helsinki,60.17,24.94
+250,France,Paris,48.85,2.35
+254,French Guiana,Cayenne,4.93,-52.33
+258,French Polynesia,Papeete,-17.53,-149.57
+260,French Southern Territories,French Southern Territories,-49.13,69.58
+266,Gabon,Libreville,0.39,9.45
+270,Gambia,Banjul,13.45,-16.58
+268,Georgia,Tbilisi,41.69,44.83
+276,Germany,Berlin,52.52,13.41
+288,Ghana,Accra,5.56,-0.2
+292,Gibraltar,Gibraltar,36.14,-5.35
+300,Greece,Athens,37.98,23.72
+304,Greenland,Nuuk (Godthåb),64.18,-51.72
+308,Grenada,St. George's,12.06,-61.75
+312,Guadeloupe,Basse-Terre,16,-61.73
+316,Guam,Hagåtña,13.48,144.75
+320,Guatemala,New Guatemala,14.64,-90.51
+831,Guernsey,St Peter Port,49.46,-2.54
+324,Guinea,Conakry,9.54,-13.68
+624,Guinea-Bissau,Bissau,11.86,-15.6
+328,Guyana,Georgetown,6.8,-58.16
+332,Haiti,Port-au-Prince,18.54,-72.34
+334,Heard and Mcdonald Islands,Heard and Mcdonald Islands,-53.08,73.51
+336,Holy See (Vatican City State),Vatican City,41.9,12.45
+340,Honduras,Tegucigalpa,14.08,-87.21
+348,Hungary,Budapest,47.5,19.04
+352,Iceland,Reykjavík,64.14,-21.9
+356,India,New Delhi,28.64,77.22
+360,Indonesia,Jakarta,-6.21,106.85
+364,Iran,Islamic Republic of Tehran,35.69,51.42
+368,Iraq,Baghdad,33.34,44.4
+372,Ireland,Dublin,53.33,-6.25
+833,Isle of Man,Douglas,54.15,-4.48
+376,Israel,Jerusalem,35.23,31.77
+380,Italy,Rome,41.89,12.48
+388,Jamaica,Kingston,18,-76.79
+392,Japan,Edo,35.69,139.69
+832,Jersey,Saint Helier,49.19,-2.1
+400,Jordan,Amman,31.96,35.95
+398,Kazakhstan,Astana,51.18,71.45
+404,Kenya,Nairobi,-1.28,36.82
+296,Kiribati,South Tarawa,1.33,172.98
+408,North Korea,Pionyang,40.34,127.51
+410,South Korea,Seul,35.91,127.77
+414,Kuwait,Kuwait City,29.37,47.98
+417,Kyrgyzstan,Bishkek,42.87,74.59
+418,Lao PDR,Vientiane,17.97,102.6
+428,Latvia,Riga,56.95,24.11
+422,Lebanon,Beirut,33.89,35.49
+426,Lesotho,Maseru,-29.32,27.48
+430,Liberia,Monrovia,6.3,-10.8
+434,Libya,Tripoli,32.88,13.19
+438,Liechtenstein,Vaduz,47.14,9.52
+440,Lithuania,Vilnius,54.69,25.28
+442,Luxembourg,Luxembourg,49.61,6.13
+807,Macedonia,Republic of Skopje,42,21.43
+450,Madagascar,Antananarivo,-18.91,47.54
+454,Malawi,Lilongwe,-13.97,33.79
+458,Malaysia,Kuala Lumpur,3.14,101.69
+462,Maldives,Malé,4.17,73.51
+466,Mali,Bamako,12.65,-8
+470,Malta,Valletta,35.9,14.51
+584,Marshall Islands,Majuro,7.09,171.38
+474,Martinique,Fort-de-France,14.61,-61.07
+478,Mauritania,Nouakchott,18.09,-15.98
+480,Mauritius,Port Louis,-20.16,57.5
+175,Mayotte,Mamoutzou,-12.78,45.23
+484,Mexico,Mexico City,19.43,-99.13
+583,Micronesia,Federated States of Palikir,6.92,158.16
+498,Moldova,Chişinău,47.01,28.86
+492,Monaco,Monaco,43.73,7.42
+496,Mongolia,Ulan Bator,47.91,106.88
+499,Montenegro,Podgorica,42.44,19.26
+500,Montserrat,Plymouth,16.71,-62.21
+504,Morocco,Rabat,34.01,-6.83
+508,Mozambique,Maputo,-25.97,32.58
+104,Myanmar,Nay Pyi Taw,19.75,96.13
+516,Namibia,Windhoek,-22.56,17.08
+520,Nauru,Yaren,166.93,-0.54
+524,Nepal,Kathmandu,27.7,85.32
+528,Netherlands,Amsterdam,52.37,4.89
+530,Netherlands Antilles,Willemstad,-68.92,12.1
+540,New Caledonia,Noumea,-22.28,166.46
+554,New Zealand,Wellington,-41.29,174.78
+558,Nicaragua,Managua,12.13,-86.25
+562,Niger,Niamey,13.51,2.11
+566,Nigeria,Abuja,9.07,7.48
+570,Niue,Alofi,-19.06,-169.92
+574,Norfolk Island,Kingston,-29.05,167.97
+580,Northern Mariana Islands,Saipan,15.21,145.75
+578,Norway,Oslo,59.91,10.75
+512,Oman,Muscat,23.61,58.59
+586,Pakistan,Islamabad,33.72,73.04
+585,Palau,Melekeok,7.5,134.62
+275,Palestinian Territory,East Jerusalem,35.23,31.77
+591,Panama,Panama City,8.99,-79.52
+598,Papua New Guinea,Port Moresby,-9.44,147.18
+600,Paraguay,Asunción,-25.3,-57.64
+604,Peru,Lima,-12.04,-77.03
+608,Philippines,Manila,14.6,120.98
+612,Pitcairn,Adamstown,-25.07,-130.1
+616,Poland,Warsaw,52.23,21.01
+620,Portugal,Lisbon,38.72,-9.13
+630,Puerto Rico,San Juan,18.47,-66.11
+634,Qatar,Doha,25.28,51.52
+638,Réunion,Saint-Denis,-20.88,55.45
+642,Romania,Bucharest,44.43,26.11
+643,Russian Federation,Moscow,55.75,37.62
+646,Rwanda,Kigali,-1.95,30.06
+652,Saint-Barthélemy,Gustavia,17.9,-62.85
+654,Saint Helena,Jamestown,-15.94,-5.72
+659,Saint Kitts and Nevis,Basseterre,17.29,-62.73
+662,Saint Lucia,Castries,14,-61.01
+663,Saint-Martin (French part),Marigot,18.07,-63.08
+666,Saint Pierre and Miquelon,Saint-Pierre,46.78,-56.17
+670,Saint Vincent and Grenadines,Kingstown,13.16,-61.22
+882,Samoa,Apia,-13.83,-171.77
+674,San Marino,San Marino,43.94,12.45
+678,Sao Tome and Principe,São Tomé,0.34,6.73
+682,Saudi Arabia,Riyadh,24.69,46.72
+686,Senegal,Dakar,14.69,-17.44
+688,Serbia,Belgrade,44.8,20.47
+690,Seychelles,Victoria,-4.62,55.45
+694,Sierra Leone,Freetown,8.48,-13.23
+702,Singapore,Singapore,1.29,103.85
+703,Slovakia,Bratislava,48.15,17.11
+705,Slovenia,Ljubljana,46.05,14.51
+90,Solomon Islands,Honiara,-9.43,159.95
+706,Somalia,Mogadishu,2.04,45.34
+710,South Africa,Pretoria,-25.74,28.19
+239,South Georgia and the South Sandwich Islands,Grytviken,-54.28,-36.51
+728,South Sudan,Yuba,6.88,31.31
+724,Spain,Madrid,40.42,-3.7
+144,Sri Lanka,Colombo,6.93,79.85
+736,Sudan,Khartoum,15.55,32.53
+740,Suriname,Paramaribo,5.87,-55.17
+744,Svalbard and Jan Mayen Islands,Longyearbyen,78.22,15.64
+748,Swaziland,Mbabane,-26.32,31.13
+752,Sweden,Stockholm,59.33,18.06
+756,Switzerland,Berne,46.95,7.45
+760,Syrian Arab Republic (Syria),Damascus,33.51,36.29
+158,Taiwan,Republic of China Taipei,25.05,121.53
+762,Tajikistan,Dushanbe,38.54,68.78
+834,Tanzania,United Republic of Dodoma,-6.17,35.74
+764,Thailand,Bangkok,13.75,100.5
+626,Timor-Leste,Dili,-8.87,125.73
+768,Togo,Lomé,6.14,1.21
+772,Tokelau,Nukunonu,-171.85,-9.2
+776,Tonga,Nuku'alofa,-21.13,-175.2
+780,Trinidad and Tobago,Port of Spain,10.67,-61.52
+788,Tunisia,Tunis,36.82,10.17
+792,Turkey,Ankara,39.92,32.85
+795,Turkmenistan,Ashkhabad,37.95,58.38
+796,Turks and Caicos Islands,Cockburn Town,21.46,-71.14
+798,Tuvalu,Funafuti,-8.52,179.19
+800,Uganda,Kampala,0.32,32.58
+804,Ukraine,Kiev,50.45,30.52
+784,United Arab Emirates,Abu Dhabi,24.47,54.37
+826,United Kingdom,London,51.51,-0.13
+840,United States of America,Washington,38.9,-77.04
+581,United States Minor Outlying Islands,Minor Outlying Islands,19.28,166.65
+858,Uruguay,Montevideo,-34.83,-56.17
+860,Uzbekistan,Tashkent,41.26,69.22
+548,Vanuatu,Port Vila,-17.73,168.32
+862,Venezuela,Caracas,10.49,-66.88
+704,Viet Nam,Hanoi,21.02,105.84
+850,Virgin Islands,Charlotte Amalie,18.34,-64.9
+876,Wallis and Futuna Islands,Mata-Utu,-13.28,-176.17
+732,Western Sahara,El Aaiún,27.16,-13.2
+887,Yemen,Sanaa,15.35,44.21
+894,Zambia,Lusaka,-15.41,28.29
+716,Zimbabwe,Harare,-17.83,31.05
